@@ -12102,22 +12102,22 @@
     "source_url": "https://unsplash.com/photos/a-lighthouse-on-a-small-island-in-the-middle-of-the-ocean-ejP1X31ckb8?utm_source=freebase&utm_medium=referral"
   },
   "city:italy:sardinia:sassari": {
-    "image_url": "https://images.unsplash.com/photo-1664013960519-0de84246e1a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTYzNzR8MHwxfHNlYXJjaHwzfHxTYXNzYXJpJTIwU2FyZGluaWF8ZW58MXwwfHx8MTc3ODkwNDU2NXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "photographer_name": "Jordi Vich Navarro",
-    "photographer_url": "https://unsplash.com/@jvich?utm_source=freebase&utm_medium=referral",
-    "source_url": "https://unsplash.com/photos/a-city-on-the-water-jdiKlJ7msME?utm_source=freebase&utm_medium=referral"
+    "image_url": "https://images.unsplash.com/photo-1720775530924-becd5db56102?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTYzNzR8MHwxfHNlYXJjaHwxfHxTYXNzYXJpJTIwU2FyZGluaWF8ZW58MXwwfHx8MTc5ODgwNzgzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "photographer_name": "Roberta",
+    "photographer_url": "https://unsplash.com/@myjapaneseisbetter?utm_source=freebase&utm_medium=referral",
+    "source_url": "https://unsplash.com/photos/a-large-building-with-many-windows-and-balconies-dzs3Zz1MikM?utm_source=freebase&utm_medium=referral"
   },
   "city:italy:sicily:agrigento": {
-    "image_url": "https://images.unsplash.com/photo-1671086634776-d3a38519cfdb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTYzNzR8MHwxfHNlYXJjaHwxfHxBZ3JpZ2VudG8lMjBTaWNpbHl8ZW58MXwwfHx8MTc3ODkwNDU2OXww&ixlib=rb-4.1.0&q=80&w=1080",
-    "photographer_name": "Marcus Ferguson",
-    "photographer_url": "https://unsplash.com/@mafergu16?utm_source=freebase&utm_medium=referral",
-    "source_url": "https://unsplash.com/photos/a-man-standing-on-top-of-a-mountain-next-to-a-lush-green-valley-cj0wWT0Nu6M?utm_source=freebase&utm_medium=referral"
+    "image_url": "https://images.unsplash.com/photo-1615754709623-0b34201e3e39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTYzNzR8MHwxfHNlYXJjaHwyfHxBZ3JpZ2VudG8lMjBTaWNpbHl8ZW58MXwwfHx8MTc5ODgwNzgzNHww&ixlib=rb-4.1.0&q=80&w=1080",
+    "photographer_name": "Luca Franzoi",
+    "photographer_url": "https://unsplash.com/@lucafranzoi98?utm_source=freebase&utm_medium=referral",
+    "source_url": "https://unsplash.com/photos/green-and-brown-tree-near-brown-concrete-building-during-daytime-UHMbFzDjRCc?utm_source=freebase&utm_medium=referral"
   },
   "city:italy:sicily:catania": {
-    "image_url": "https://images.unsplash.com/photo-1641286894787-4a2a97a1e34a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTYzNzR8MHwxfHNlYXJjaHwxfHxDYXRhbmlhJTIwU2ljaWx5fGVufDF8MHx8fDE3Nzg5MDQ1NzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    "photographer_name": "Samir Kharrat",
-    "photographer_url": "https://unsplash.com/@samirkharrat?utm_source=freebase&utm_medium=referral",
-    "source_url": "https://unsplash.com/photos/a-view-of-a-city-with-a-mountain-in-the-background-XLHOHmKj7g8?utm_source=freebase&utm_medium=referral"
+    "image_url": "https://images.unsplash.com/photo-1523365154888-8a758819b722?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTYzNzR8MHwxfHNlYXJjaHwxfHxDYXRhbmlhJTIwU2ljaWx5fGVufDF8MHx8fDE3OTg4MDc4MzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+    "photographer_name": "Sam Ferrara",
+    "photographer_url": "https://unsplash.com/@samferrara?utm_source=freebase&utm_medium=referral",
+    "source_url": "https://unsplash.com/photos/photo-of-house-near-cliff-and-body-of-water-uNvgvo2cs7k?utm_source=freebase&utm_medium=referral"
   },
   "city:italy:sicily:cefalu": {
     "image_url": "https://images.unsplash.com/photo-1524942434100-2b3f200f5b40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTYzNzR8MHwxfHNlYXJjaHwxfHxDZWZhbHUlMjBTaWNpbHl8ZW58MXwwfHx8MTc3ODkwNDU3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
@@ -32076,10 +32076,10 @@
     "source_url": "https://unsplash.com/photos/body-of-water-near-trees-xi4H7Z9MDfA?utm_source=freebase&utm_medium=referral"
   },
   "subdivision:italy:sicily": {
-    "image_url": "https://images.unsplash.com/photo-1549893072-4bc678117f45?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTYzNzR8MHwxfHNlYXJjaHwzfHxTaWNpbHklMjBJdGFseXxlbnwxfDB8fHwxNzc4OTA0NTY3fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    "photographer_name": "Kristīne Zāle (Macro Viewpoint)",
-    "photographer_url": "https://unsplash.com/@macro_viewpoint?utm_source=freebase&utm_medium=referral",
-    "source_url": "https://unsplash.com/photos/aerial-photography-of-house-near-sea-during-daytime-EZT6qusWOBQ?utm_source=freebase&utm_medium=referral"
+    "image_url": "https://images.unsplash.com/photo-1499678329028-101435549a4e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTYzNzR8MHwxfHNlYXJjaHwyfHxTaWNpbHklMjBJdGFseXxlbnwxfDB8fHwxNzk4ODA3ODMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    "photographer_name": "Anders Jildén",
+    "photographer_url": "https://unsplash.com/@andersjilden?utm_source=freebase&utm_medium=referral",
+    "source_url": "https://unsplash.com/photos/vernazza-coastal-village-in-italy-cYrMQA7a3Wc?utm_source=freebase&utm_medium=referral"
   },
   "subdivision:italy:trentino_alto_adige": {
     "image_url": "https://images.unsplash.com/photo-1655142028324-44e3f4caf131?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w5MTYzNzR8MHwxfHNlYXJjaHwzfHxUcmVudGlubyUyMEFsdG8lMjBBZGlnZSUyMEl0YWx5fGVufDF8MHx8fDE3Nzg5MTk4NzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
